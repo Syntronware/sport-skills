@@ -70,8 +70,8 @@ export default function TermsPage() {
 
       <Section title="Content">
         <p>
-          SportPath and its lessons belong to Syntronware Limited. You may use them for your own learning. Coaching videos
-          belong to their creators and play from YouTube under YouTube&apos;s terms.
+          SportPath and its lessons, including the lesson videos, belong to Syntronware Limited. You may use them for your
+          own learning.
         </p>
       </Section>
 

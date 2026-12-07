@@ -53,7 +53,7 @@ export default function PrivacyPage() {
         <List
           items={[
             'To create your account, sign you in, and keep your tracks and progress across your devices.',
-            'To write your lessons and find coaching videos for them.',
+            'To write your lessons and show the video for each lesson.',
             'To manage your subscription and open the lessons your plan includes.',
             'To send the emails you ask for, such as sign-in codes, and notifications such as a reminder that your trial ends tomorrow.',
             'To keep the service secure and fix problems.',
@@ -76,7 +76,7 @@ export default function PrivacyPage() {
             'Render (servers for our API) and Neon (database).',
             'Cloudflare (the website).',
             'OpenRouter (the AI models that write lessons).',
-            'Google YouTube Data API (finding coaching videos).',
+            'Google YouTube Data API (finding coaching references for our lesson videos; no personal data is sent).',
             'Resend (sending email).',
             'RevenueCat, Apple and Google (subscriptions and payments).',
             'Expo, Apple and Google (push notifications).',
